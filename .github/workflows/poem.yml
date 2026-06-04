@@ -1,6 +1,7 @@
 name: Poetry Bot
 
 on:
+  workflow_dispatch:
   repository_dispatch:
     types: [get_poem]
 
